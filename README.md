@@ -2,6 +2,9 @@
 
 This is a git repository of the well known keyboard / FX processors ROM collection hosted at https://dbwbp.com/index.php/9-misc/37-synth-eprom-dumps.
 
+## MD5 checksums
+
+```
 8cc4b08ea6e5a904802b5fead669f6a4  360 MIDI Bass (EPROMs, alternate set).zip
 5f251c1e06d9812a69ba089d7b970442  AAC_Tiracon_6V.zip
 578254beb308fe33289b1bb51352119b  AAC_Tiracon_6V_1990_SER1266.zip
@@ -1248,3 +1251,4 @@ a4bc297e80a0a0ec6c4bedce043431a0  Zoom 8080 27c1001.zip
 b6142298f6f3966863dd8a619bd27352  Zoom 9010 ROM.zip
 6004590aade3b6963578a69f3c05d1d5  Zoom 9050 (Fri Jun 11 20-13-52 1993 0001 9050 BASE LINE Prog Ver 026) [TMS27C020].zip
 08d96b17473965612a6429125f663987  Zoom 9150 Valve DSP 039-0002 (27C1001 or 27C010).rar
+```
